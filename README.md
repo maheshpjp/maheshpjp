@@ -26,9 +26,8 @@ const mahesh = {
   institute:  "Rajiv Gandhi Institute of Petroleum Technology",
   cgpa:       7.44,
   batch:      "2023–2027",
-  currentRole: "React Native Developer Intern @ ProdigalAI",
+  Experience: "React Native Developer Intern @ ProdigalAI",
   interests:  ["Real-Time Systems", "IoT", "Full-Stack Web", "Mobile Dev"],
-  funFact:    "Reduced water wastage by 35% with a soil sensor system 🌱",
 };
 ```
 
