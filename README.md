@@ -140,16 +140,6 @@ const mahesh = {
 
 ---
 
-## 📊 GitHub Stats
-
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=maheshpjp&theme=tokyonight&hide_border=true&background=0d1117)](https://git.io/streak-stats)
-
-</div>
-
----
 
 ## 🏆 Achievements
 
@@ -191,6 +181,17 @@ const mahesh = {
 ## 🤝 Soft Skills
 
 `🧭 Leadership` &nbsp; `⏱️ Time Management` &nbsp; `🤲 Collaboration`
+
+---
+
+## 📊 GitHub Stats
+
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=maheshpjp&theme=tokyonight&hide_border=true&background=0d1117)](https://git.io/streak-stats)
+
+</div>
 
 ---
 
