@@ -8,9 +8,8 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mahesh--prajapati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahesh-kumar-prajapati-190721281/)
-[![Email](https://img.shields.io/badge/Gmail-maheshkumarprajapati518-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maheshkumarprajapati518@gmail.com)
-[![Institute](https://img.shields.io/badge/RGIPT-23CD3023-FF6B35?style=for-the-badge&logo=graduation-cap&logoColor=white)](mailto:23cd3023@rgipt.ac.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahesh-kumar-prajapati-190721281/)
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maheshkumarprajapati518@gmail.com)
 [![Phone](https://img.shields.io/badge/Call-+91--8708891964-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+918708891964)
 
 </div>
@@ -143,12 +142,6 @@ const mahesh = {
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=maheshpjp&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshpjp&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
-
-</div>
 
 <div align="center">
 
