@@ -22,7 +22,6 @@
 ```typescript
 const mahesh = {
   name:       "Mahesh Kumar Prajapati",
-  roll:       "23CD3023",
   degree:     "B.Tech — Computer Science & Design Engineering",
   institute:  "Rajiv Gandhi Institute of Petroleum Technology",
   cgpa:       7.44,
